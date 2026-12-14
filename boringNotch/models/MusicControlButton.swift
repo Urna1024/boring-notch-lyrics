@@ -5,6 +5,7 @@
 //  Created by Alexander on 2025-11-16.
 //
 
+import Foundation
 import Defaults
 
 enum MusicControlButton: String, CaseIterable, Identifiable, Codable, Defaults.Serializable {
@@ -47,25 +48,25 @@ enum MusicControlButton: String, CaseIterable, Identifiable, Codable, Defaults.S
     var label: String {
         switch self {
         case .shuffle:
-            return "Shuffle"
+            return NSLocalizedString("Shuffle", comment: "")
         case .previous:
-            return "Previous"
+            return NSLocalizedString("Previous", comment: "")
         case .playPause:
-            return "Play/Pause"
+            return NSLocalizedString("Play/Pause", comment: "")
         case .next:
-            return "Next"
+            return NSLocalizedString("Next", comment: "")
         case .repeatMode:
-            return "Repeat"
+            return NSLocalizedString("Repeat", comment: "")
         case .volume:
-            return "Volume"
+            return NSLocalizedString("Volume", comment: "")
         case .favorite:
-            return "Favorite"
+            return NSLocalizedString("Favorite", comment: "")
         case .goBackward:
-            return "Backward 15s"
+            return NSLocalizedString("Backward 15s", comment: "")
         case .goForward:
-            return "Forward 15s"
+            return NSLocalizedString("Forward 15s", comment: "")
         case .none:
-            return "Empty slot"
+            return NSLocalizedString("Empty slot", comment: "")
         }
     }
 
